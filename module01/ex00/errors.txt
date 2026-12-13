@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: The Work Mobility Pass is available because the move is work-related and the employee works in the private sector.
+- What the portal says (section §1): The employee must work for a private company with at least 10 employees, move more than 70 km or to another planet, and apply before paying moving costs. The grant is up to €1,500.
+- How I found out: I compared the AI's eligibility explanation with §1 of the official portal. The AI omitted the distance/another-planet condition and the maximum grant.
+
+MISTAKE 2
+- What the AI says: The Young Traveller Grant is available to private-sector employees under 35, and the Large Family Bonus is available to families with two dependent children.
+- What the portal says (section §2 and §3): The Young Traveller Grant requires applicants to be under 30 and enrolled in apprenticeship or vocational training, renting near the training centre or host company. The Large Family Bonus requires at least 3 dependent children, with the youngest under 2 or expected, plus income and application-timing conditions.
+- How I found out: I checked §§2–3. The household has two children aged 9 and 6, so it does not qualify for the Large Family Bonus, and Young Traveller eligibility is not established.
+
+MISTAKE 3
+- What the AI says: Families moving for work can claim a Family Mobility tax credit of 25% of moving costs, up to €2,000, through tax-return box 7MF.
+- What the portal says (section: final statement): No Family Mobility tax credit is listed. The portal states that no other moving benefit is currently offered by the organisations of the Galactic Union.
+- How I found out: I reviewed all seven benefits and the portal's concluding statement. The claimed tax credit, percentage, cap, and tax box are not supported by the official portal.

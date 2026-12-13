@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send Bazar Betelgeuse the matt brass renders | Sofia Reyes | Within 3 days (committed by Sofia 2 days ago) |
+| Confirm whether Bazar Betelgeuse approves the matt brass finish | You (Project Manager) | As soon as renders are received |
+| Produce 3 matt brass prototypes | Thomas Petit | In 10 days |
+| Confirm the exact number of globes required (1,500 or 1,800) | You (Project Manager) | Within 4 days (6 days from Aiko's request, made 2 days ago) |
+| Confirm availability and feasibility of 300 additional globes with Santraginus Glass | Thomas Petit | Before confirming an order increase |
+| Call Helena Brandt to reassure her and confirm the quantity decision | You (Project Manager) | Within the next few days |
+| Obtain the new Bazar Betelgeuse brand guidelines and brief Sofia on packaging requirements and approval process | You (Project Manager) | Before packaging files are finalized |
+| Update AUBE packaging files with the new logo | Sofia Reyes | Before packaging goes to print; exact deadline to be confirmed |
+| Prepare a short AUBE status update covering progress, risks, and recommendations for the management committee | You (Project Manager) | In 3 days, before 9:00 AM |
+
